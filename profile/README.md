@@ -13,3 +13,15 @@
 3. **Rehearse together.** Stage Mode shows the speaking order and who's up next.
 
 > **In development.** We're getting the first version ready to test with small groups. The app isn't publicly available yet.
+
+## Follow the build
+
+[Join the welcome discussion](https://github.com/CueHuddle/feedback/discussions/1) · [Suggest an idea](https://github.com/CueHuddle/feedback/discussions/categories/ideas) · [See what's next](https://github.com/CueHuddle/feedback/blob/main/ROADMAP.md)
+
+<details>
+<summary>See the rehearsal lobby</summary>
+
+<br>
+<img src="./lobby-preview.png" width="780" alt="CueHuddle's English lobby with Cue the mascot, a quick round button, and an invite field.">
+
+</details>
